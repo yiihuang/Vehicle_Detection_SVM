@@ -4,6 +4,10 @@
 
 This project implements a computer vision system that can detect and track vehicles in video streams using Histogram of Oriented Gradients (HOG) features with Support Vector Machine (SVM) classifiers. It solves the problem of automated vehicle detection in dashcam footage, which is a critical component in autonomous driving systems, traffic monitoring, and driver assistance technologies.
 
+## 🎥 Demo
+
+![Vehicle Detection Demo](img/demo.gif)
+
 ---
 
 ## 📁 Project Structure
